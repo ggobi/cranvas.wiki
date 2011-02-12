@@ -14,6 +14,7 @@
 * [[point glyphs]]
 * [[selection calculus]]
 * [[data selector]]
+* [[brushing]]
 
 ## Specific Functions
 
