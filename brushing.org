@@ -187,17 +187,39 @@ the last three constitute the Action.
    underlying model would indicate, e.g., whether a point is selected
    or not. This makes sense in both the GUI context
    (QItemSelectionModel, GtkTreeSelection) and in programs like GGobi
-   (pts_under_brush). 
+   (pts_under_brush). There would be two types of selection model:
+   region and observation.  The selection itself can take many forms:
+   a logical vector, a numeric vector of weights, or a matrix for a
+   region.  The initial selection by the user is always unweighted.
 
 ** Action
    In terms of software design, the Action links the Selector,
    specifically the SelectionModel, with the pipeline. Is the Action
    just an extension of the pipeline, operating in reverse and
    branching out to other datasets? There is a certain elegance to
-   this, in that the pipeline for every dataset is merged. The
-   SelectionModel itself could be the last pipeline stage. Column
-   filtering would keep these stages light-weight so that performance
-   impact is minimal.
+   this, in that the pipeline for every dataset is merged. The weird
+   thing is that source of the selection is the user, not the
+   underlying data. 
+
+   A more natural selection pipeline would root at the initial
+   selection, and the Scale would listen to the final selection and
+   pass some sort of aesthetic change off to the data pipeline. The
+   Linker(s) would be implemented in the selection pipeline. The
+   pipeline would be responsible for converting regions to
+   observations and weighting the selection of observations. The
+   resolving and linking is implemented by simple R functions.
+#+BEGIN_EXAMPLE
+                 selection pipline     scale
+user-event => region => obs => data1-sel => data1-change
+                          `-=> data2-sel => data2-change
+#+END_EXAMPLE
+   We say "pipeline", but the selection model is too simple to deserve
+   a mutaframe.  Of course, the actual data will need to be accessible
+   throughout; it's simply not clear that all the other variables need
+   to be there. Certainly, this brush pipeline will not be
+   transforming/filtering the data columns. Would something want to
+   view the selection as a variable? It could always be made an
+   attribute in the data.
 
 ** Brush memory
    Could be implemented through a general implementation of pipeline
