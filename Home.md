@@ -5,7 +5,7 @@
 * Instructions on installing `qtbase` and `qtpaint` under different operating systems.
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
-* [[Install the cranvas package]]
+* Install the cranvas package: simply run `Rscript cranvas/roxygenize.R`
 
 ## Common Features
 
