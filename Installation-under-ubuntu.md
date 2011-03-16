@@ -4,14 +4,17 @@
 
 #### For Ubuntu 10.10 
 
-* (Optional but recommended) Add the CRAN Ubuntu repository to your /etc/apt/sources.list as per the [instructions on CRAN](http://cran.r-project.org/bin/linux/ubuntu/)
+* (Optional but recommended) Add the CRAN Ubuntu repository to your `/etc/apt/sources.list` file as per the [instructions on CRAN](http://cran.r-project.org/bin/linux/ubuntu/)
 
 * Then run
        
       sudo apt-get update
+
+* Followed by 
+
       sudo apt-get install libqt4-dev qt4-qmake git r-base-core r-base-dev
 
-  which will install all required packages, including current R versions.
+which will install all required packages, including current R versions.
 
 * That is all. Now install the R package
  
