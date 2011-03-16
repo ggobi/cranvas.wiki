@@ -8,10 +8,10 @@
 
 * Then run
        
-      `sudo apt-get update`
-      `sudo apt-get install libqt4-dev qt4-qmake git r-base-core r-base-dev`
+      sudo apt-get update
+      sudo apt-get install libqt4-dev qt4-qmake git r-base-core r-base-dev
 
-which will install all required packages, including current R versions.
+  which will install all required packages, including current R versions.
 
 * That is all. Now install the R package
  
