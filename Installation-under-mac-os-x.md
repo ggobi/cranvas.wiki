@@ -24,4 +24,4 @@ First [install homebrew](http://mxcl.github.com/homebrew) and run `brew dr` to c
     git clone git://github.com/ggobi/qtpaint.git && R CMD install qtpaint
     git clone git://github.com/ggobi/plumbr.git && R CMD install plumbr
 
-(Some of us have problems with getting this installation to work.)
+(Some of us have problems with getting this brew installation to work.)
