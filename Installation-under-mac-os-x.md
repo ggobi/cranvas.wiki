@@ -11,6 +11,8 @@ R CMD INSTALL qtbase --preclean
 R CMD INSTALL qtpaint --preclean
 7. Similarly, install plumbr from http://github.com/ggobi/plumbr
 8. For qmosaic you'll also need to install the productplots package from http://github.com/hadley/productplots
+Finally, install cranvas from the cranvas directory by using:
+R CMD INSTALL . 
 
 # Mac OS X - with brew
 
@@ -21,3 +23,5 @@ First [install homebrew](http://mxcl.github.com/homebrew) and run `brew dr` to c
     git clone git://github.com/ggobi/qtbase.git && R CMD install qtbase
     git clone git://github.com/ggobi/qtpaint.git && R CMD install qtpaint
     git clone git://github.com/ggobi/plumbr.git && R CMD install plumbr
+
+(Some of us have problems with getting this installation to work.)
