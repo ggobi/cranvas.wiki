@@ -2,7 +2,7 @@ Both either method, first make sure that you have xcode installed.
 
 # Mac OS X
 
-1. Install Qt from http://qt.nokia.com/ Use the LGPL version, and the SDK complete development environment
+1. Install Qt from http://qt.nokia.com/ Use the LGPL version, and the SDK complete development environment, and most people with new machines should use the cocoa version from http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x
 2. cmake 2.8.1 or later needs to be installed from cmake.org Need to ensure that it makes the command line scripts
 4. Might need to set PATH so that both are visible.
 5. Change into the directory where you want to keep the libraries, and get a copy of qtbase and qtpaint (qtinterfaces) from http://github.com/ggobi/.
