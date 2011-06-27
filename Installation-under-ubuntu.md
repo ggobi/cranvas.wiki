@@ -28,4 +28,3 @@ which will install all required packages, including current R versions.
 
 * check out the source packages at: [[http://github.com/ggobi/qtbase]] and [[http://github.com/ggobi/qtpaint]]
 * run `R CMD build qtbase --binary` then `R CMD install` the binary package, or directly `R CMD INSTALL qtbase --preclean`; similar for `qtpaint`
-* the cranvas packages needs to be processed by roxygen first; then install from the roxygen'ed sources.
