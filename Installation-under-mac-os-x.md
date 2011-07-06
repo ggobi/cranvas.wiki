@@ -9,7 +9,8 @@ Both either method, first make sure that you have xcode installed.
 6. Install the packages:
 R CMD INSTALL qtbase --preclean
 R CMD INSTALL qtpaint --preclean
-7. Similarly, install plumbr from http://github.com/ggobi/plumbr
+7. Similarly, install plumbr from http://github.com/ggobi/plumbr, and http://github.com/ggobi/objectSignals
+8. cranvas also depends on the scales package, which for now can be found at https://github.com/hadley/scales
 8. For qmosaic you'll also need to install the productplots package from http://github.com/hadley/productplots
 Finally, install cranvas from the cranvas directory by using:
 R CMD INSTALL . 
