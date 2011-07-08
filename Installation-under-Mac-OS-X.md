@@ -4,8 +4,7 @@
 4. Check your PATH, ensuring that both are visible.
 5. Change into the directory where you want to keep these libraries, and retrieve them:
     *     objectSignals, plumbr, qtbase, qtpaint, cranvas from http://github.com/ggobi
-    *     scales, productplots from http://github.com/hadley (scales, productplots).
-Note:  The "brew" section below shows one way to automate the retrieval.
+    *     scales, productplots from http://github.com/hadley
 6. Install the packages:
    <pre>
    R CMD INSTALL qtbase --preclean
