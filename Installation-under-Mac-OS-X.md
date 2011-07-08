@@ -25,7 +25,7 @@ rm -rf plumbr && git clone git://github.com/ggobi/plumbr.git && R CMD install pl
 
 An alternative method of installing Qt and cmake is to use homebrew, though it should be noted that some of us have been unsuccessful when using brew to install Qt.
 
-1. [install homebrew](http://mxcl.github.com/homebrew) and run `brew dr` to check everything is ok.  
+1. [install homebrew](http://mxcl.github.com/homebrew) and run `brew dr` to test it.  
 2. Install cmake and qt using the command line.
 <pre>
     brew install cmake
