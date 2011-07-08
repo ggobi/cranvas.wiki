@@ -1,5 +1,5 @@
 1. Make sure that you have a recent version of xcode installed.
-2. Install Qt from http://qt.nokia.com/. Use the LGPL version, and the SDK complete development environment, and most people with new machines should use the cocoa version from http://qt.nokia.com/downloads/qt-for-open-sourcecpp-development-on-mac-os-x
+2. Install Qt from http://qt.nokia.com/. Use the LGPL version and the SDK complete development environment, and most people with new machines should use the cocoa version from http://qt.nokia.com/downloads/qt-for-open-sourcecpp-development-on-mac-os-x
 3. Install cmake (version 2.8.1 or later); obtain it from cmake.org. 
 4. Check your PATH, ensuring that both are visible.
 5. Change into the directory where you want to keep these libraries, and retrieve them:
