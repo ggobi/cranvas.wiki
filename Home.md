@@ -24,7 +24,7 @@
 
 ## For Developers
 
-* [[a simpler function to match keys]]
+* [[utilities]]
 * [[how to rotate a view]]
 
 ## Misc
