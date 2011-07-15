@@ -22,8 +22,9 @@
 
 * [[parallel coordinates plot]]
 
-## Code Snippets/Demos
+## For Developers
 
+* [[a simpler function to match keys]]
 * [[how to rotate a view]]
 
 ## Misc
