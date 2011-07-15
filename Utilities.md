@@ -1,5 +1,26 @@
 # Utilities in cranvas
 
+## Break character strings
+
+`break_str()` can break characters strings into "several lines" by replacing certain characters with `\n`, which may be useful to wrap long (axis) labels. This is the default way to deal with labels in par-coords plot. See `?break_str` for details.
+
+## Extend ranges by a certain amount
+
+`extend_ranges()` can accept a numeric vector or a vector of length 2 or a matrix and return the extended limits. The form of the matrix matches with `qrect` in qtbase, i.e. 
+
+    x0 y0
+    x1 y1
+
+We aim to replace the old `make_window_ranges()` in the near future.
+
 ## A simpler function to match keys
 
 The function `match_key()` was designed to save some typing efforts like `event$key() == Qt$Qt$Key_PageDown`; we can use `match_key('PageDown')` inside an event callback function to do the same thing. See `?match_key` or the source code of `qparallel()` for examples.
+
+## Reorder variables in a data frame
+
+`reorder_var()` can reorder a data frame in various ways: ANOVA, MDS or random forest.
+
+## Axis locations
+
+`axis_loc()` calculate the "pretty" locations of tick marks.
