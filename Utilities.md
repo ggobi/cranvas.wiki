@@ -24,3 +24,7 @@ The function `match_key()` was designed to save some typing efforts like `event$
 ## Axis locations
 
 `axis_loc()` calculate the "pretty" locations of tick marks.
+
+## Draw a brush rectangle
+
+As long as you have a correct meta data structure, you can call `draw_brush(painter, brush, meta)` to draw a brush rectangle. See the source code of `qbar()` or `qparallel()` for applications.
