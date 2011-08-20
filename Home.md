@@ -7,7 +7,7 @@
   * [[installation under Mac OS X]]
 * Install the cranvas package
   * users: `R CMD INSTALL cranvas`
-  * developers: run `Rscript cranvas/roxygenize.R` (or open R and `source('roxygenize.R')`; the first time will be very slow, but if your roxygenize this package again via `source()`, it will be much faster)
+  * developers: run `Rscript cranvas/roxygenize.R` (or open R and `source('roxygenize.R')`, or simply double click on the script to run it)
 
 ## Common Features
 
