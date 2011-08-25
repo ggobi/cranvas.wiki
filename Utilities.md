@@ -29,6 +29,10 @@ The function `match_key()` was designed to save some typing efforts like `event$
 
 As long as you have a correct meta data structure, you can call `draw_brush(painter, brush, meta)` to draw a brush rectangle. See the source code of `qbar()` or `qparallel()` for applications.
 
+## Draw labels for the identified cases
+
+Similarly we can use `draw_identify()` to draw labels.
+
 ## Sync limits of layers
 
 The function `sync_limits()` can sync the limits of an arbitrary number of layers; all the limits are set to `meta$limits`, so it is important that you remember to update this component in the meta data.
@@ -36,3 +40,15 @@ The function `sync_limits()` can sync the limits of an arbitrary number of layer
 ## Switch values of two variables
 
 `switch_value('x', 'y')` can switch the values of the variables `x` and `y`; this function is designed to make it easier to handle horizontal and vertical plots, in which we only need to switch some variables in the meta data and the drawing remains the same. See the source code of `qbar()` for example.
+
+## Check validity of data
+
+Use `check_data()` in the first place in a plotting function; if the data provided was not created from `qdata()`, it will do the conversion and issue a message.
+
+## Access the last used data
+
+`last_data()` should be a reasonable default for the `data` argument of a plotting function.
+
+## Set the cursor shape
+
+`set_cursor()` can change the cursor on a plot view, as long as you attach an event on `brush$cursor` (see `qhist()` for an example).
