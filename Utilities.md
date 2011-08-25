@@ -52,3 +52,11 @@ Use `check_data()` in the first place in a plotting function; if the data provid
 ## Set the cursor shape
 
 `set_cursor()` can change the cursor on a plot view, as long as you attach an event on `brush$cursor` (see `qhist()` for an example).
+
+## Make lighter colors
+
+`lighter()` does the job.
+
+## Common interactions
+
+A series of functions like `common_xxx_xxx()` can reduce the length of code and make all plots more consistent in terms of interactions.
