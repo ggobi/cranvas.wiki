@@ -6,8 +6,16 @@
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
 * Install the cranvas package
-  * users: `R CMD INSTALL cranvas`
-  * developers: run `Rscript cranvas/roxygenize.R` (or open R and `source('roxygenize.R')`, or simply double click on the script to run it)
+
+```r
+if (!require('devtools')) install.packages('devtools')
+library(devtools)
+pkgs <- list(cwickham = 'munsell', hadley = c('productplots', 'scales', 'densityvis'),
+             ggobi = c('objectSignals', 'plumbr', 'qtpaint', 'tourr', 'cranvas'))
+for (repo in names(pkgs)) {
+  for (pkg in pkgs[[repo]]) install_github(pkg, repo)
+}
+```
 
 ## Common Features
 
