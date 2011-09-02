@@ -5,17 +5,7 @@
 * Instructions on installing `qtbase` and `qtpaint` under different operating systems.
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
-* Install the cranvas package
-
-```r
-if (!require('devtools')) install.packages('devtools')
-library(devtools)
-pkgs <- list(cwickham = 'munsell', hadley = c('productplots', 'scales', 'densityvis'),
-             ggobi = c('objectSignals', 'plumbr', 'qtpaint', 'tourr', 'cranvas'))
-for (repo in names(pkgs)) {
-  for (pkg in pkgs[[repo]]) install_github(pkg, repo)
-}
-```
+* Install the cranvas package: see R code in https://github.com/ggobi/cranvas/issues/92
 
 ## Common Features
 
