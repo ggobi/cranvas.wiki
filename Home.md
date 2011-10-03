@@ -2,15 +2,16 @@
 
 ## Installation
 
-* Instructions on installing `qtbase` and `qtpaint` under different operating systems.
+* Instructions on installing Qt under different operating systems.
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
-  * Users with R >= 2.14.0 can ignore the above instructions and simply install from Bioconductor
+* Install the `cranvas` package
+  * Users with R >= 2.14.0 can install `qtbase` and `qtpaint` from Bioconductor
 ```r
 source("http://www.bioconductor.org/biocLite.R")
 biocLite(c('qtbase', 'qtpaint'))
 ```
-* Install the cranvas package
+  * otherwise just use the code below
 ```r
 ## install dependency from CRAN
 install.packages(c('scales', 'tourr', 'objectSignals', 'maps'))
@@ -18,7 +19,7 @@ install.packages(c('scales', 'tourr', 'objectSignals', 'maps'))
 ## install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
 library(devtools)
-pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('plumbr', 'cranvas'))
+pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('plumbr', 'qtbase', 'qtpaint', 'cranvas'))
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
