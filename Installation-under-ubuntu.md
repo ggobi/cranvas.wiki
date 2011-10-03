@@ -12,7 +12,7 @@
 
 * Followed by 
 
-      sudo apt-get install libqt4-dev qt4-qmake git r-base-core r-base-dev
+      sudo apt-get install libqt4-dev qt4-qmake r-base-core r-base-dev
 
 which will install all required packages, including current R versions.
  
