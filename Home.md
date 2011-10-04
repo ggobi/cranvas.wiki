@@ -13,13 +13,16 @@ biocLite(c('qtbase', 'qtpaint'))
 ```
   * otherwise just use the code below
 ```r
-## install dependency from CRAN
-install.packages(c('scales', 'tourr', 'objectSignals', 'maps'))
-
-## install other dependencies from GitHub
+## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
 library(devtools)
-pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('plumbr', 'qtbase', 'qtpaint', 'cranvas'))
+## it takes a few minutes to install qtbase, but you do not need to reinstall it every time
+install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
+
+## install dependencies from CRAN
+install.packages(c('scales', 'tourr', 'objectSignals', 'maps'))
+
+pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('plumbr', 'cranvas'))
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
