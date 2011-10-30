@@ -20,9 +20,9 @@ library(devtools)
 install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
 
 ## install dependencies from CRAN
-install.packages(c('scales', 'tourr', 'objectSignals', 'maps'))
+install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr', 'maps'))
 
-pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('plumbr', 'cranvas'))
+pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = c('cranvas'))
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
