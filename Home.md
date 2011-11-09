@@ -6,12 +6,7 @@
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
 * Install the `cranvas` package
-  * Users with R >= 2.14.0 can install `qtbase` and `qtpaint` from Bioconductor
-```r
-source("http://www.bioconductor.org/biocLite.R")
-biocLite(c('qtbase', 'qtpaint'))
-```
-  * otherwise just use the code below
+  * install all packages from GitHub using the `devtools` package
 ```r
 ## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
@@ -25,6 +20,11 @@ pkgs <- list(hadley = c('productplots', 'densityvis'),
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
+```
+  * alternatively, for users with R >= 2.14.0, `qtbase` and `qtpaint` can be installed from Bioconductor (other packages still have to be installed from GitHub, though)
+```r
+source("http://www.bioconductor.org/biocLite.R")
+biocLite(c('qtbase', 'qtpaint'))
 ```
 
 ## Common Features
