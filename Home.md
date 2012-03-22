@@ -21,10 +21,9 @@ for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
 ```
-  * alternatively, for users with R >= 2.14.0, `qtbase` and `qtpaint` can be installed from Bioconductor (other packages still have to be installed from GitHub, though)
+  * alternatively, for users with R >= 2.14.2, `qtbase` and `qtpaint` can be installed from CRAN
 ```r
-source("http://www.bioconductor.org/biocLite.R")
-biocLite(c('qtbase', 'qtpaint'))
+install.packages(c('qtbase', 'qtpaint'))
 ```
 
 ## Common Features
