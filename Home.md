@@ -7,6 +7,7 @@
   * [[installation under Mac OS X]]
 * Install the `cranvas` package
   * install all packages from GitHub using the `devtools` package
+
 ```r
 ## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
