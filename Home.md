@@ -5,8 +5,7 @@
 * Instructions on installing Qt under different operating systems.
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
-* Install the `cranvas` package
-  * install all packages from GitHub using the `devtools` package
+* Install the `cranvas` package (using the `devtools` package)
 
 ```r
 ## use devtools to install other dependencies from GitHub
@@ -15,16 +14,11 @@ library(devtools)
 ## it takes a few minutes to install qtbase, but you do not need to reinstall it every time
 install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
 
-install.packages('scales') # install scales from CRAN
-pkgs <- list(hadley = c('productplots', 'densityvis'), 
-             ggobi = c('tourr', 'objectSignals', 'objectProperties', 'plumbr', 'cranvas'))
+install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr')) # install scales from CRAN
+pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = 'cranvas')
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
-```
-  * alternatively, for users with R >= 2.14.2, `qtbase` and `qtpaint` can be installed from CRAN
-```r
-install.packages(c('qtbase', 'qtpaint'))
 ```
 
 ## Common Features
