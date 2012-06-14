@@ -6,7 +6,7 @@ Then run
        
 ```bash
 sudo apt-get update
-sudo apt-get install libqt4-dev qt4-qmake cmake r-base-dev
+sudo apt-get install libqt4-dev qt4-qmake cmake r-base-dev libcurl4-gnutls-dev
 ```
 
 which will install all required packages, including current R versions.
