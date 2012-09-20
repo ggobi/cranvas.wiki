@@ -15,10 +15,12 @@ library(devtools)
 install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
 
 install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr')) # install scales from CRAN
-pkgs <- list(hadley = c('productplots', 'densityvis'), ggobi = 'cranvas')
+pkgs <- list(hadley = c('productplots', 'densityvis'))
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
 }
+## and finally cranvas:
+install_github('cranvas', 'ggobi', args="--no-multiarch")
 ```
 
 ## Common Features
