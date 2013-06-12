@@ -14,7 +14,7 @@ library(devtools)
 ## it takes a few minutes to install qtbase, but you do not need to reinstall it every time
 install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
 
-install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr')) # install scales from CRAN
+install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
 pkgs <- list(hadley = c('productplots', 'densityvis'))
 for (repo in names(pkgs)) {
   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
