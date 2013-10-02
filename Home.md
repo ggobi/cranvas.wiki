@@ -5,6 +5,8 @@
 * Instructions on installing Qt under different operating systems.
   * [[installation under Ubuntu]]
   * [[installation under Mac OS X]]
+  * [[installation under Windows 32-bit]]
+  * [[installation under Windows 64-bit]]
 * Install the `cranvas` package (using the `devtools` package)
 
 ```r
