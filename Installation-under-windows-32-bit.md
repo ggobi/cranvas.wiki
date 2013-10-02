@@ -1,5 +1,3 @@
-# Install Qt under Windows 32-bit
-
 ## Build qtbase
 
 1.	Install the latest R and Rtools. Add the following to your PATH, in which ... should be substituted by the directory that installed R and Rtools.
