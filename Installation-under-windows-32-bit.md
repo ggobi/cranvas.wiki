@@ -7,7 +7,7 @@
 ...\R\bin\i386;
 ```
 
-2.	Install [cmake](www.cmake.org) 2.8.11 from http://www.cmake.org/files/v2.8/cmake-2.8.11-win32-x86.exe. Add `...\CMake 2.8\bin` to the PATH.
+2.	Install [cmake](http://www.cmake.org) 2.8.11 from http://www.cmake.org/files/v2.8/cmake-2.8.11-win32-x86.exe. Add `...\CMake 2.8\bin` to the PATH.
 
 3.	Download and install the [Qt libraries (32 bit Windows)](http://download.qt-project.org/official_releases/qt/4.8/4.8.4/qt-win-opensource-4.8.4-mingw.exe). Then add `...\Qt\4.8.4\bin` to the PATH.
 
@@ -59,7 +59,7 @@ R CMD INSTALL --build qtbase
 1.	Add the `...\qtbase\local\lib` to PATH.
 	where ... is replaced by your R library path. Run `?.libPaths` in R to find out it.
 	
-2.	Download glext.h from [www.opengl.org/registry/api/glext.h](www.opengl.org/registry/api/glext.h)
+2.	Download glext.h from http://www.opengl.org/registry/api/glext.h
 	And copy it to `...\Qt\4.8.4\src\opengl\`
 
 	Add a line to `C:\Qt\4.8.4\include\QtOpenGL\qgl.h` :
