@@ -81,7 +81,6 @@ R CMD INSTALL --build qtbase
 ```
 
 # Build cranvas
-
 ```r
 ## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
