@@ -13,8 +13,8 @@
 ## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
 library(devtools)
-## For Ubuntu or Mac, it takes a few minutes to install qtbase, but you do not need to reinstall it every time
-## Do NOT run the next line if you use WINDOWS!
+## On Ubuntu or Mac, it takes a few minutes to install qtbase, but you do not need to reinstall it every time
+## WINDOWS users, please do NOT run the next line!
 install_github('qtbase', 'ggobi'); install_github('qtpaint', 'ggobi')
 
 install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
