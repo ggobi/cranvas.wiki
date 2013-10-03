@@ -86,7 +86,7 @@ mingw32-make
 	where ... is replaced by your R library path. Run `?.libPaths` in R to find out it.
 	
 2.	Download glext.h from http://www.opengl.org/registry/api/glext.h
-	And copy it to `...\Qt\4.8.4\src\opengl\`
+	And copy it to `C:\Qt\4.8.4\src\opengl\`
 
 	Add a line to `C:\Qt\4.8.4\include\QtOpenGL\qgl.h` :
 ```
