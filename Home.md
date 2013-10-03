@@ -1,5 +1,7 @@
 # `cranvas` Wiki
 
+[[Issues]]
+
 ## Installation
 
 * Instructions on installing Qt under different operating systems.
