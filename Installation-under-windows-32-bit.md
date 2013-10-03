@@ -62,7 +62,7 @@ R CMD INSTALL --build qtbase
 2.	Download glext.h from http://www.opengl.org/registry/api/glext.h
 	And copy it to `...\Qt\4.8.4\src\opengl\`
 
-	Add a line to `C:\Qt\4.8.4\include\QtOpenGL\qgl.h` :
+	Add a line to `...\Qt\4.8.4\include\QtOpenGL\qgl.h` :
 ```
 #include "../../src/opengl/glext.h"
 ```
