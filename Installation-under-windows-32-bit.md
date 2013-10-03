@@ -79,3 +79,19 @@ R CMD INSTALL --build qtbase
 ```
 	R CMD INSTALL --build qtpaint
 ```
+
+# Build cranvas
+
+```r
+## use devtools to install other dependencies from GitHub
+if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
+library(devtools)
+
+install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
+pkgs <- list(hadley = c('productplots', 'densityvis'))
+for (repo in names(pkgs)) {
+  for (pkg in pkgs[[repo]]) install_github(pkg, repo)
+}
+## and finally cranvas:
+install_github('cranvas', 'ggobi', args="--no-multiarch")
+```
