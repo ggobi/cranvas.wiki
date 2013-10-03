@@ -1,6 +1,6 @@
 ## Build qtbase
 
-1.	Install the latest R and Rtools. Add the following to your PATH, in which ... should be substituted by the directory that installed R and Rtools.
+1.	Install R and Rtools. Add the following to your PATH, in which ... should be substituted by the directory that installed R and Rtools.
 ```
 ...\Rtools\bin;
 ...\Rtools\gcc-4.6.3\bin;
@@ -54,7 +54,7 @@ R CMD INSTALL --build qtbase
 
 
 
-## Building qtpaint
+## Build qtpaint
 
 1.	Add the `...\qtbase\local\lib` to PATH.
 	where ... is replaced by your R library path. Run `?.libPaths` in R to find out it.
