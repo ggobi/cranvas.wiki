@@ -1,4 +1,4 @@
-## Building qtbase
+## Build qtbase
 
 1.	Install R and Rtools. Add the following to your PATH, in which ... should be substituted by the directory that installed R and Rtools.
 ```
@@ -79,3 +79,5 @@ mingw32-make
 ```
 	Please make sure the folder qtbase is completely clean (i.e., has never been built).
 	If not, get the clean copy from step 16.
+
+## Build qtpaint
