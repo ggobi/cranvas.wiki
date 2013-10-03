@@ -4,7 +4,7 @@
 ```
 ...\Rtools\bin;
 ...\Rtools\gcc-4.6.3\bin;
-...\R\bin\i386;
+...\R\bin\x64;
 ```
 
 2.	Install [cmake](www.cmake.org) 2.8.11 from http://www.cmake.org/files/v2.8/cmake-2.8.11-win32-x86.exe. Add `...\CMake 2.8\bin` to the PATH.
