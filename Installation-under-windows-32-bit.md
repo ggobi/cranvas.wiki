@@ -7,23 +7,23 @@
 ...\R\bin\i386;
 ```
 
-2.	Install [cmake 2.8.11](http://www.cmake.org/files/v2.8/cmake-2.8.11-win32-x86.exe) from [www.cmake.org](www.cmake.org). Add `...\CMake 2.8\bin` to the PATH.
+2.	Install [cmake](www.cmake.org) 2.8.11 from http://www.cmake.org/files/v2.8/cmake-2.8.11-win32-x86.exe. Add `...\CMake 2.8\bin` to the PATH.
 
 3.	Download and install the [Qt libraries (32 bit Windows)](http://download.qt-project.org/official_releases/qt/4.8/4.8.4/qt-win-opensource-4.8.4-mingw.exe). Then add `...\Qt\4.8.4\bin` to the PATH.
 
-4. Install Perl and add its bin to the PATH.
+4.	Install Perl and add its bin to the PATH.
 
-5.	Set the CMAKE environment variable to point to your cmake.exe. 
-	(for example, `C:\Program Files\CMake 2.8\bin\cmake.exe`)
+5.	Set the `CMAKE` environment variable to point to your `cmake.exe`. 
+	(for example, `...\CMake 2.8\bin\cmake.exe`)
 
-6.	Set QMAKE environment variable to point to qmake.exe. 
-	(for example, `C:\Qt\4.8.4\bin\qmake.exe`)
+6.	Set `QMAKE` environment variable to point to `qmake.exe`. 
+	(for example, `...\Qt\4.8.4\bin\qmake.exe`)
 
-7.	Set RC_COMPILER environment variable to point to windres.exe from Rtools. Make sure to change the backslash(`\`) to slash(`/`) here.
-	(for example, `C:/Program Files/Rtools/gcc-4.6.3/bin/windres.exe`)
+7.	Set `RC_COMPILER` environment variable to point to `windres.exe` from Rtools. Make sure to change the backslash(`\`) to slash(`/`) here.
+	(for example, `.../Rtools/gcc-4.6.3/bin/windres.exe`)
 
-8.	Set QTBASE_QT_PATH to the directory containing qmake.exe.
-	(for example, `C:\Qt\4.8.4\bin`)
+8.	Set `QTBASE_QT_PATH` to the directory containing `qmake.exe`.
+	(for example, `...\Qt\4.8.4\bin`)
 
 9.	Make sure perl, cmake, Qt, R-32bit, Rtools, Rtools-gcc are on your PATH.
 	Example PATH to build qtbase (better to put these before others):
