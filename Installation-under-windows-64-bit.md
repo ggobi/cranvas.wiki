@@ -105,19 +105,3 @@ mingw32-make
 ```
 	R CMD INSTALL --build qtpaint
 ```
-
-# Build cranvas
-
-```r
-## install scales from CRAN
-install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) 
-## use devtools to install other dependencies from GitHub
-if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
-library(devtools)
-pkgs <- list(hadley = c('productplots', 'densityvis'))
-for (repo in names(pkgs)) {
-  for (pkg in pkgs[[repo]]) install_github(pkg, repo)
-}
-## and finally cranvas:
-install_github('cranvas', 'ggobi', args="--no-multiarch")
-```
