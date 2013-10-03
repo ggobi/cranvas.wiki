@@ -81,3 +81,27 @@ mingw32-make
 	If not, get the clean copy from step 16.
 
 ## Build qtpaint
+
+1.	Add the `...\qtbase\local\lib` to PATH.
+	where ... is replaced by your R library path. Run `?.libPaths` in R to find out it.
+	
+2.	Download glext.h from http://www.opengl.org/registry/api/glext.h
+	And copy it to `...\Qt\4.8.4\src\opengl\`
+
+	Add a line to `C:\Qt\4.8.4\include\QtOpenGL\qgl.h` :
+```
+#include "../../src/opengl/glext.h"
+```
+
+	??? An alternative way is editing `OpenGLPainter.cpp`
+```
+	#ifdef Q_OS_WIN
+	#include "glext.h"
+	#endif
+```
+
+3.	Download [qtpaint](https://github.com/ggobi/qtpaint)
+	Start the command shell, go to the directory containing qtpaint. Run: 
+```
+	R CMD INSTALL --build qtpaint
+```
