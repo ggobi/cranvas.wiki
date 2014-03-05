@@ -9,7 +9,7 @@
   * [[installation under Windows 64-bit]]
 * Install the `cranvas` package (using the `devtools` package)
 
-```r
+```{r}
 ## use devtools to install other dependencies from GitHub
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
 library(devtools)
