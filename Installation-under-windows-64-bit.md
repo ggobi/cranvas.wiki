@@ -1,3 +1,5 @@
+Please see http://cranvas.org/download.html instead.
+
 ## Build qtbase
 
 1.	Install R and Rtools. Add the following to your PATH, in which ... should be substituted by the directory that installed R and Rtools.
